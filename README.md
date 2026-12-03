@@ -1,4 +1,4 @@
-# <img src="./assets/app-icon.png" width="32" align="absmiddle" alt="" /> WincyStick
+# <img src="https://wincyfu.cn/products/wincystick/assets/44043.png" width="32" align="absmiddle" alt="" /> WincyStick
 
 **把想做的事，留在眼前。**
 
@@ -8,7 +8,7 @@ WincyStick 是一款为 Mac 设计的轻量桌面便签计划与回顾工具。�
 
 <p align="center">
   <a href="https://wincyfu.cn/zh/products/wincystick">
-    <img src="./assets/hero-desktop-site.jpg" width="100%" alt="WincyStick 桌面便签与产品官网预览（点击访问官网）" />
+    <img src="https://wincyfu.cn/products/wincystick/assets/wincystick-final-frame.jpg" width="100%" alt="WincyStick 桌面便签与产品官网预览（点击访问官网）" />
   </a>
 </p>
 
@@ -41,7 +41,7 @@ WincyStick 是一款为 Mac 设计的轻量桌面便签计划与回顾工具。�
 把每日待办、本周想推进的方向和本月计划留在同一张便签里。需要临时记录时，按快捷键呼出快捷便签，每行一条批量存入今日待办，也可以为任意事项添加多条补充备注。
 
 <p align="center">
-  <img src="./assets/main-and-quick-capture.png" width="72%" alt="WincyStick 主便签与快捷便签界面" />
+  <img src="https://wincyfu.cn/products/wincystick/assets/home-notes.png" width="72%" alt="WincyStick 主便签与快捷便签界面" />
 </p>
 
 - **日 / 周 / 月同屏规划**：上方写本月与本周方向，下方按日展开待办，支持单日与跨天任务。
@@ -54,11 +54,11 @@ WincyStick 是一款为 Mac 设计的轻量桌面便签计划与回顾工具。�
 记录不只是打勾。WincyStick 会根据本地计划与完成记录自动整理周、月、年回顾，配合年度完成热力图，让你随时回头看见自己的推进轨迹。
 
 <p align="center">
-  <img src="./assets/review-week.webp" width="100%" alt="WincyStick 每周回顾界面" />
+  <img src="https://wincyfu.cn/products/wincystick/assets/review-week.webp" width="100%" alt="WincyStick 每周回顾界面" />
 </p>
 
 <p align="center">
-  <img src="./assets/review-year.webp" width="100%" alt="WincyStick 年度回顾与全年完成热力图" />
+  <img src="https://wincyfu.cn/products/wincystick/assets/review-year.webp" width="100%" alt="WincyStick 年度回顾与全年完成热力图" />
 </p>
 
 - **本机自动整理**：基础回顾由本地规则整理，不依赖云端服务，并支持手动补充个人总结。
