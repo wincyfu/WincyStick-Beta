@@ -1,4 +1,4 @@
-# WincyStick
+# <img src="./assets/app-icon.png" width="32" align="absmiddle" alt="" /> WincyStick
 
 **把想做的事，留在眼前。**
 
