@@ -13,7 +13,7 @@ WincyStick 是一款为 Mac 设计的轻量桌面便签计划与回顾工具。�
 </p>
 
 <p align="center">
-  <a href="https://github.com/wincyfu/WincyStick-Beta/releases/download/beta0.1.1/WincyStick-Beta-0.1.1-arm64.zip"><strong>下载 Beta 0.1.1（Apple 芯片 Mac）</strong></a>
+  <a href="https://github.com/wincyfu/WincyStick-Beta/releases/download/beta0.1.1/WincyStick-Beta.zip"><strong>下载 Beta 0.1.1（Apple 芯片 Mac）</strong></a>
   ·
   <a href="https://wincyfu.cn/zh/products/wincystick"><strong>访问产品官网</strong></a>
   ·
@@ -24,11 +24,11 @@ WincyStick 是一款为 Mac 设计的轻量桌面便签计划与回顾工具。�
 
 ## 下载与安装
 
-- **下载最新版**：[WincyStick-Beta-0.1.1-arm64.zip](https://github.com/wincyfu/WincyStick-Beta/releases/download/beta0.1.1/WincyStick-Beta-0.1.1-arm64.zip)（[查看发布页与 SHA256 校验](https://github.com/wincyfu/WincyStick-Beta/releases/tag/beta0.1.1)）
+- **下载最新版**：[WincyStick-Beta.zip](https://github.com/wincyfu/WincyStick-Beta/releases/download/beta0.1.1/WincyStick-Beta.zip)（[查看发布页与 SHA256 校验](https://github.com/wincyfu/WincyStick-Beta/releases/tag/beta0.1.1)）
 - **产品官网**：[wincyfu.cn/zh/products/wincystick](https://wincyfu.cn/zh/products/wincystick)（[English](https://wincyfu.cn/en/products/wincystick)）
 - **系统要求**：搭载 Apple 芯片（M 系列）的 Mac，macOS 14 或更高版本（暂不支持 Intel Mac）。
 
-1. 下载并解压 `WincyStick-Beta-0.1.1-arm64.zip`，将 `WincyStick Beta.app` 拖入「应用程序」目录。
+1. 下载并解压 `WincyStick-Beta.zip`，将 `WincyStick Beta.app` 拖入「应用程序」目录。
 2. 首次启动时，如遇到 macOS 安全拦截，请前往「系统设置 → 隐私与安全性」，点击「仍要打开」。
 3. 更多安装、更新与卸载说明请参阅 [安装指南](INSTALL.md)。
 

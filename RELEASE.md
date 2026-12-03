@@ -24,7 +24,7 @@ WincyStick 首个对外公开试用版现已开放下载。
 
 免费试用，支持 Apple 芯片（M 系列）Mac，需 macOS 14 或更新版本。
 
-下载下方 `WincyStick-Beta-0.1.1-arm64.zip`，解压后将 `WincyStick Beta.app` 拖入「应用程序」。本版尚未通过 Apple 公证，首次打开可能遇到系统拦截，详见[安装指南](https://github.com/wincyfu/WincyStick-Beta/blob/main/INSTALL.md)。
+下载下方 `WincyStick-Beta.zip`，解压后将 `WincyStick Beta.app` 拖入「应用程序」。本版尚未通过 Apple 公证，首次打开可能遇到系统拦截，详见[安装指南](https://github.com/wincyfu/WincyStick-Beta/blob/main/INSTALL.md)。
 
 产品官网：[wincyfu.cn/zh/products/wincystick](https://wincyfu.cn/zh/products/wincystick)
 
