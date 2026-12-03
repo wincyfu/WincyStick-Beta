@@ -2,36 +2,89 @@
 
 **把想做的事，留在眼前。**
 
-WincyStick 是一款轻巧的 Mac 桌面便签。随手记下今天要做的事，把周月计划留在桌面一角，再通过回顾看见自己的行动与积累。
+[![版本](https://img.shields.io/badge/Beta-0.1.1-2f4f4f?style=flat-square)](https://github.com/wincyfu/WincyStick-Beta/releases/tag/beta0.1.1) [![系统要求](https://img.shields.io/badge/macOS-14%2B%20%7C%20Apple%20Silicon-4a5d4e?style=flat-square)](INSTALL.md) [![产品官网](https://img.shields.io/badge/官网-wincyfu.cn-5b533b?style=flat-square)](https://wincyfu.cn/zh/products/wincystick)
 
-**暂未开放下载。** 开放后会在这里更新。
+WincyStick 是一款为 Mac 设计的轻量桌面便签计划与回顾工具。随手记下今天要做的事，把日、周、月计划留在桌面一角，通过自动整理的周、月、年回顾与年度热力图看见自己的行动与积累。
 
- Apple 芯片 Mac · macOS 14 及以上
+<p align="center">
+  <a href="https://wincyfu.cn/zh/products/wincystick">
+    <img src="./assets/hero-desktop-site.jpg" width="100%" alt="WincyStick 桌面便签与产品官网预览（点击访问官网）" />
+  </a>
+</p>
 
-## 随手记，不打断
+<p align="center">
+  <a href="https://github.com/wincyfu/WincyStick-Beta/releases/download/beta0.1.1/WincyStick-Beta-0.1.1-arm64.zip"><strong>下载 Beta 0.1.1（Apple 芯片 Mac）</strong></a>
+  ·
+  <a href="https://wincyfu.cn/zh/products/wincystick"><strong>访问产品官网</strong></a>
+  ·
+  <a href="INSTALL.md">安装指南</a>
+  ·
+  <a href="https://github.com/wincyfu/WincyStick-Beta/issues/new/choose">反馈与建议</a>
+</p>
 
-用快捷键呼出便签，把想到的事写下来。支持一次录入多条事项，也可以为事项添加补充备注。
+## 下载与安装
 
-## 今天与方向，一起看见
+- **下载最新版**：[WincyStick-Beta-0.1.1-arm64.zip](https://github.com/wincyfu/WincyStick-Beta/releases/download/beta0.1.1/WincyStick-Beta-0.1.1-arm64.zip)（[查看发布页与 SHA256 校验](https://github.com/wincyfu/WincyStick-Beta/releases/tag/beta0.1.1)）
+- **产品官网**：[wincyfu.cn/zh/products/wincystick](https://wincyfu.cn/zh/products/wincystick)（[English](https://wincyfu.cn/en/products/wincystick)）
+- **系统要求**：搭载 Apple 芯片（M 系列）的 Mac，macOS 14 或更高版本（暂不支持 Intel Mac）。
 
-每日事项、每周方向和每月计划放在一起。完成后勾选，需要时改期，让计划跟得上实际的生活。
+1. 下载并解压 `WincyStick-Beta-0.1.1-arm64.zip`，将 `WincyStick Beta.app` 拖入「应用程序」目录。
+2. 首次启动时，如遇到 macOS 安全拦截，请前往「系统设置 → 隐私与安全性」，点击「仍要打开」。
+3. 更多安装、更新与卸载说明请参阅 [安装指南](INSTALL.md)。
 
-## 回头看，也是一种前进
+> 当前免费 Beta 使用临时签名，尚未经过 Apple 公证，因此首次打开可能出现系统安全提示。无需关闭 Gatekeeper 或 SIP。
 
-通过周、月、年回顾和年度热力图，找回做过的事。支持搜索、Markdown 导出，以及将回顾同步到 Obsidian。
+## 核心功能
 
-## 留在自己的桌面
+### 随手记，不打断
 
-八种纸色，自由移动和缩放。记录保存在本机，无需注册账号；提供最近删除恢复与本地备份。
+把每日待办、本周想推进的方向和本月计划留在同一张便签里。需要临时记录时，按快捷键呼出快捷便签，每行一条批量存入今日待办，也可以为任意事项添加多条补充备注。
 
-## 试用说明
+<p align="center">
+  <img src="./assets/main-and-quick-capture.png" width="72%" alt="WincyStick 主便签与快捷便签界面" />
+</p>
 
-当前暂未开放下载。Beta 尚未通过 Apple 公证，首次打开可能遇到系统拦截，请参阅[安装指南](INSTALL.md)。目前仅支持 Apple 芯片 Mac，暂不支持手机同步与 AI 功能。
+- **日 / 周 / 月同屏规划**：上方写本月与本周方向，下方按日展开待办，支持单日与跨天任务。
+- **快捷便签批量录入**：随时呼出快捷便签，写完按 `⌘ + Return` 批量追加到今天。
+- **灵活整理**：勾选原位划线，支持改期、暂放、重要标记、拖动排序与多步撤销。
+- **留在桌面一角**：八种纸色（暖黄、浅绿、浅蓝、淡粉、浅紫、米黄、米白、雾灰蓝），自由移动与缩放，靠近屏幕左上角自动吸附贴齐。
 
-[已知限制](KNOWN_ISSUES.md) · [隐私说明](PRIVACY.md) · [试用条款](TERMS.md)
+### 周、月、年回顾与年度热力图
+
+记录不只是打勾。WincyStick 会根据本地计划与完成记录自动整理周、月、年回顾，配合年度完成热力图，让你随时回头看见自己的推进轨迹。
+
+<p align="center">
+  <img src="./assets/review-week.webp" width="100%" alt="WincyStick 每周回顾界面" />
+</p>
+
+<p align="center">
+  <img src="./assets/review-year.webp" width="100%" alt="WincyStick 年度回顾与全年完成热力图" />
+</p>
+
+- **本机自动整理**：基础回顾由本地规则整理，不依赖云端服务，并支持手动补充个人总结。
+- **搜索与找回**：支持全文搜索定位原记录，提供「最近删除」恢复功能。
+- **同步到 Obsidian**：可将周、月、年回顾单向同步至你指定的 Obsidian 库，自动区域外保留个人笔记，遇到冲突或外部改动时自动停止覆盖并提示。
+- **本地安全存储**：数据保存在本机，无需注册账号；每日首次修改前自动备份（保留最近 30 天），支持 Markdown 导出与备份恢复。
+
+## 常用快捷键
+
+| 操作 | 快捷键 |
+| --- | --- |
+| 唤回主便签 | `Control + Option + Command + P` |
+| 呼出快捷便签 | `Control + Option + J` |
+| 快捷便签批量保存到今天 | `Command + Return` |
+| 主便签保存事项 | `Return` |
+| 添加补充备注 | `Shift + Return` |
+| 隐藏窗口 | `Command + W`（点击 Dock 图标或快捷键可重新唤回） |
+
+## 了解更多与产品官网
+
+访问 [WincyStick 产品官网](https://wincyfu.cn/zh/products/wincystick)，查看完整交互演示、八种纸色预览与常见问题解答。
+
+- [安装指南](INSTALL.md) · [已知限制](KNOWN_ISSUES.md) · [隐私说明](PRIVACY.md) · [试用条款](TERMS.md)
 
 ## 反馈
 
-欢迎通过 [Issues](https://github.com/wincyfu/WincyStick-Beta/issues/new/choose) 告诉我遇到的问题或想改进的地方。提交截图前，请遮挡私人记录。
+欢迎通过 [Issues](https://github.com/wincyfu/WincyStick-Beta/issues/new/choose) 或 [官网反馈入口](https://wincyfu.cn/zh/contact/letter?feedback=wincystick) 提交问题与建议。上传截图前请遮挡私人记录。
 
-喜欢 WincyStick，欢迎点一个 Star，关注后续更新。
+如果 WincyStick 对你有帮助，欢迎点一个 Star 关注后续更新。
