@@ -2,7 +2,7 @@
 
 **把想做的事，留在眼前。**
 
-[![版本](https://img.shields.io/badge/Beta-0.1.2-2f4f4f?style=flat-square)](https://github.com/wincyfu/WincyStick-Beta/releases/latest) [![系统要求](https://img.shields.io/badge/macOS-14%2B%20%7C%20Apple%20Silicon-4a5d4e?style=flat-square)](INSTALL.md) [![产品官网](https://img.shields.io/badge/官网-wincyfu.cn-5b533b?style=flat-square)](https://wincyfu.cn/zh/products/wincystick)
+[![版本](https://img.shields.io/badge/Beta-0.2.0-2f4f4f?style=flat-square)](https://github.com/wincyfu/WincyStick-Beta/releases/tag/beta0.2.0) [![系统要求](https://img.shields.io/badge/macOS-14%2B%20%7C%20Apple%20Silicon-4a5d4e?style=flat-square)](INSTALL.md) [![产品官网](https://img.shields.io/badge/官网-wincyfu.cn-5b533b?style=flat-square)](https://wincyfu.cn/zh/products/wincystick)
 
 WincyStick 是一款为 Mac 设计的轻量桌面便签计划与回顾工具。随手记下今天要做的事，把日、周、月计划留在桌面一角，通过自动整理的周、月、年回顾与年度热力图看见自己的行动与积累。
 
@@ -13,7 +13,7 @@ WincyStick 是一款为 Mac 设计的轻量桌面便签计划与回顾工具。�
 </p>
 
 <p align="center">
-  <a href="https://github.com/wincyfu/WincyStick-Beta/releases/latest/download/WincyStick-Beta.zip"><strong>下载 Beta 0.1.2（Apple 芯片 Mac）</strong></a>
+  <a href="https://github.com/wincyfu/WincyStick-Beta/releases/download/beta0.2.0/WincyStick-Beta.zip"><strong>下载 Beta 0.2.0（Apple 芯片 Mac）</strong></a>
   ·
   <a href="https://wincyfu.cn/zh/products/wincystick"><strong>访问产品官网</strong></a>
   ·
@@ -24,7 +24,7 @@ WincyStick 是一款为 Mac 设计的轻量桌面便签计划与回顾工具。�
 
 ## 下载与安装
 
-- **下载最新版**：[WincyStick-Beta.zip](https://github.com/wincyfu/WincyStick-Beta/releases/latest/download/WincyStick-Beta.zip)（[查看发布页与 SHA256 校验](https://github.com/wincyfu/WincyStick-Beta/releases/latest)）
+- **下载最新版**：[WincyStick-Beta.zip](https://github.com/wincyfu/WincyStick-Beta/releases/download/beta0.2.0/WincyStick-Beta.zip)（[查看发布页与 SHA256 校验](https://github.com/wincyfu/WincyStick-Beta/releases/tag/beta0.2.0)）
 - **产品官网**：[wincyfu.cn/zh/products/wincystick](https://wincyfu.cn/zh/products/wincystick)（[English](https://wincyfu.cn/en/products/wincystick)）
 - **系统要求**：搭载 Apple 芯片（M 系列）的 Mac，macOS 14 或更高版本（暂不支持 Intel Mac）。
 
@@ -32,7 +32,7 @@ WincyStick 是一款为 Mac 设计的轻量桌面便签计划与回顾工具。�
 2. 首次启动时，如遇到 macOS 安全拦截，请前往「系统设置 → 隐私与安全性」，点击「仍要打开」。
 3. 更多安装、更新与卸载说明请参阅 [安装指南](INSTALL.md)。
 
-> 当前免费 Beta 使用临时签名，尚未经过 Apple 公证，因此首次打开可能出现系统安全提示。无需关闭 Gatekeeper 或 SIP。
+> 当前免费 Beta 0.2.0（构建 4）使用临时签名，尚未经过 Apple 公证，因此首次打开可能出现系统安全提示。无需关闭 Gatekeeper 或 SIP。
 
 ## 核心功能
 
