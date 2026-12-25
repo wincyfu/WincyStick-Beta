@@ -6,7 +6,7 @@ body:
     id: version
     attributes:
       label: Beta 版本
-      placeholder: Beta 0.1
+      placeholder: Beta 0.2.0
     validations:
       required: true
   - type: input
